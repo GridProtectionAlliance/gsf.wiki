@@ -26,7 +26,6 @@ Additions, updates and fixes to GSF since last major software releases ([PQDIF](
 - Fixed error in OutputStreamDevice.cs for MySQL installations.
 - Fixed GSFSchema.sql for versions of MySQL since 5.7.6 when VIRTUAL was introduced as a keyword.
 - Fixed names of tables referenced in foreign key constraints in the MySQL database script. MySQL servers on Linux platforms are case sensitive.
-
 - Implemented slight optimization for config frame change detection by checking for binary image length differences first.
 - Updated phasor measurement mapper to compare newly received configuration frames to the last received to better report and manage actual configuration changes
 - Fixed the completeness report to use the correct statistics for data quality errors and time quality errors.
@@ -88,7 +87,6 @@ Additions, updates and fixes to GSF since last major software releases ([PQDIF](
 - Added "TagNamePrefixRemoveCount" property to PI adapter to remove a level of tag name prefixes (like those acquired from a subscription, e.g., "SOURCE!") from PI tag names when performing automated metadata synchronization.
 - Fixed error message in MultiProtocolFrameParser when receiving data on the command channel.
 - Modified PhasorMeasurementMapper initialization so that configuration frame loading happens after loading configuration from the database.
-
 - Added PagedList functionality for enumerations
 - Modified the LogicalThreadOperation to allow requeuing the action of a running operation at a different priority.
 - Fixed exception handling in LogicalThreadScheduler.
@@ -172,8 +170,6 @@ Additions, updates and fixes to GSF since last major software releases ([PQDIF](
 - Disposed of manual reset event in communications client base class
 - Modified FileProcessor to use the InternalBufferSize property to set the internal buffer size of the FileSystemWatchers.
 - Added the InternalBufferSize property to GSF.IO.FileProcessor.
-
-
 
 # PQDIF:
 
