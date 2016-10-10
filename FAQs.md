@@ -1,6 +1,6 @@
-* [How to adjust available GEP meta-data provided by the publisher](how-to-adjust-available-gep-meta-data-provided-by-the-publisher)
+* [How to adjust available GEP meta-data provided by the publisher](#how-to-adjust-available-gep-meta-data-provided-by-the-publisher)
 * [How to filter GEP meta-data provided by a publisher from a subscriber](#how-to-filter-gep-meta-data-provided-by-a-publisher-from-a-subscriber)
-* [Moving openHistorian 1.0 archive or statistics data to another location](moving-openHistorian-10-archive-or-statistics-data-to-another-location)
+* [Moving openHistorian 1.0 archive or statistics data to another location](#moving-openHistorian-10-archive-or-statistics-data-to-another-location)
 
 ### How to Adjust Available GEP Meta-data Provided by the Publisher
 This is accomplished by adjusting the field set in the source openPDC. You can do this by specifying a custom `MetadataTables` parameter in the connection string for `INTERNAL!DATAPUBLISHER`.  You can find this adapter in the openPDC Manager under Actions / Manage Custom Actions. From the “Manage Custom Action Adapters” screen, select the `INTERNAL!DATAPUBLISHER` from the list of adapters at the bottom of the screen, then in the  `Connection String` list of `Parameters`, select `MetadataTables` and adjust the `SELECT` statements as follows:
