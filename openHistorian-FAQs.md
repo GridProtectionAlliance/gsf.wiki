@@ -1,4 +1,4 @@
-* [Moving openHistorian 1.0 archive or statistics data to another location](#moving-openhistorian-10-archive-or-statistics-data-to-another-location)
+* [Moving openHistorian 1.0 Archive or Statistics Data to Another Location](#moving-openhistorian-10-archive-or-statistics-data-to-another-location)
 
 ### Moving openHistorian 1.0 Archive or Statistics Data to Another Location
 Disabling the statistics archive is not recommended as you may want to turn daily data quality reports on in the future that will be built upon this data. You can, however, move the files to a different folder and/or drive. This is usually as simple as changing the paths to locations related to "stat" files in the openPDC.exe.config file, see XML snippets below.
