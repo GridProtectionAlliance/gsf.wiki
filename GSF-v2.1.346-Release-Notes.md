@@ -1,4 +1,4 @@
-## GSF v2.1.346 Release Notes
+## Changes since GSF v2.1.264
 
 ### Updates Since Last Major Release
 
