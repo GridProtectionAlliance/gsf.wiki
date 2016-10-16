@@ -7,7 +7,7 @@
 * [GSF Core Updates](#gsf-core-updates)
 * [GSF Web Updates](#gsf-web-updates)
 * [GSF PQDIF / EMAX / SEL File Parser Updates](#gsf-pqdif--emax--sel-file-parser-updates)
-* [GSF Installater Actions Updates](#gsf-installater-actions-updates)
+* [GSF Installer Actions Updates](#gsf-installer-actions-updates)
 * [Other GSF Project Updates](#other-gsf-project-updates)
 
 #### GSF Time-Series Library Updates
@@ -179,7 +179,7 @@
 *  GSF.SELEventParser: Reorganized event file parsing logic.
 *  GSF.EMAX: Modified the EMAX parser to correct for invalid timestamps in the data file.
 
-#### GSF Installater Actions Updates
+#### GSF Installer Actions Updates
 
 *  GSF.InstallerActions: Modified ServiceAccountAction to attempt to grant rights to start and stop the service to the service account and admins group.
 *  GSF.InstallerActions: Updated logging and property access in CustomActions.cs, updated XmlFileAction to provide read functionality, and added ConnectionStringAction for parsing connection strings.
