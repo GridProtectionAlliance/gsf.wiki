@@ -194,7 +194,7 @@
 *  GSF.ServiceProcess: Moved the code to open the StatusLog to ensure the log is opened before triggering the ServiceStarting event.
 *  GSF.Geo: Added the GSF.Geo project to the solution.
 *  GSF.Windows: Added ChartExtensions to the solution.
-*  GSF Documentation: Add documentation for Filter Expressions.
+*  GSF Documentation: Add documentation for [Filter Expressions](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Documentation/FilterExpressions.md).
 *  GSF Tools: Updated form icon and title of No-Internet Access Fix Utility.
 *  GSF Tools: Added AlarmLog to list of default excluded tables during migration for DataMigrationUtility
 *  GSF BuildScripts: Added code to enable signing of ConfigCrypter, ConfigEditor, and NoInetFixUtil assemblies.
