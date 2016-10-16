@@ -1,5 +1,3 @@
-## GSF v2.1.264 Release Notes
-
 Additions, updates and fixes to GSF since last major software releases ([PQDIF](#pqdif) / [E-Max](#e-max-fixes) below).
 
 - Modified PowerMultiCalculator to work for MySQL installations.
