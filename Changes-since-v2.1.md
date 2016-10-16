@@ -2,7 +2,6 @@ Additions, updates and fixes to GSF since last major software releases ([PQDIF](
 
 - Modified PowerMultiCalculator to work for MySQL installations.
 - Fixed NullReferenceExceptions in the input device wizard.
-- Added e-mail notifier to the DyanmicCalculator assembly to allow conditional e-mail notifications to be sent.
 - Added exception threshold to DataSubscriber to limit the number of exceptions that are allowed to occur on a connection within a fixed time window before the connection is reset automatically.
 - Added logic to properly remove a concentrator's child devices when updating a PDC's configuration via the input wizard.
 - Fixed NullReferenceExceptions when writing to historic archive files.
