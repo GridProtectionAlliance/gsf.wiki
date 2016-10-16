@@ -1,6 +1,4 @@
-## Changes since GSF v2.1.264
-
-### Updates Since Last Major Release
+### Changes since GSF v2.1.264
 
 * [GSF Time-Series Library Updates](#gsf-time-series-library-updates)
 * [GSF Time-Series Library Adapter Updates](#gsf-time-series-library-adapter-updates)
