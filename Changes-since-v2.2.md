@@ -1,21 +1,14 @@
+### Updates Since Last Major Release
 
-### New Features and Improvements:
-
-* [New web interfaces](https://github.com/GridProtectionAlliance/openHistorian-grafana#openhistorian-grafana-data-source) to support [Grafana](http://grafana.org/) dashboards
-* Support for [PostgreSQL](https://www.postgresql.org/) configuration databases
-* Bulk power calculation adapter improvements including a more functional [AdjustmentStrategy](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Libraries/Adapters/PowerCalculations/PowerMultiCalculator/PowerMultiCalculatorAdapter.cs#L47) parameter for line-to-line and line-to-neutral adjusments
-* Time-series applications now allow for [self-hosted web applications](https://github.com/GridProtectionAlliance/openHistorian#openhistorian) which enables functionality for web based UIs and APIs
-* New dyanmic e-mail responder adapter that will send an e-mail based on a [custom expression](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Libraries/Adapters/DynamicCalculator/EmailNotifier.cs#L96)
-* Simplified installation deployments signed with extended validation certificate
-
-### Important Fixes:
-
-* Improved performance of secure implementations of Gateway Exchange Protocol for access control list lookups in service and manager implementations
-* Better phasor reduction management in manager, output streams and GEP meta-data synchronization (e.g., reducing output stream to only positive sequence phasors)
-* Fixed issues in openHistorian 1.0 data and statistic archive deployments with potential race conditions between rollovers and reading data to prevent data access issues
-* Outage logs now properly serialize stop timestamps in UTC ensuring proper data gap recovery operations
-* NT SERVICE accounts are now assigned needed rights in installer to restart associated host service allowing restart buttons to properly function
-* Fixed issues related to creating and using a custom abstract synchrophasor configurations 
+* [GSF Time-Series Library Updates](#gsf-time-series-library-updates)
+* [GSF Time-Series Library Adapter Updates](#gsf-time-series-library-adapter-updates)
+* [GSF Phasor Protocol Updates](#gsf-phasor-protocol-updates)
+* [GSF Historian Updates](#gsf-historian-updates)
+* [GSF Core Updates](#gsf-core-updates)
+* [GSF Web Updates](#gsf-web-updates)
+* [GSF PQDIF / EMAX / SEL File Parser Updates](#gsf-pqdif--emax--sel-file-parser-updates)
+* [GSF Installater Actions Updates](#gsf-installater-actions-updates)
+* [Other GSF Project Updates](#other-gsf-project-updates)
 
 #### GSF Time-Series Library Updates
 
