@@ -5,7 +5,7 @@ Disabling the statistics archive is not recommended as you may want to turn dail
 
 It is generally safest to use the "XML Configuration Editor" for changes to the configuration file;  this tool will even automatically restart the service for you to apply changes. If you make changes to the XML manually, you must make sure the openPDC is not running before you save any updates to the file and backing up the file is recommended (note that using the XML Configuration Editor also makes a backup for you). 
 
-*Important!* You should setup a new folder with needed rights on the target drive  _before_ you make changes to the configuration file (see notes below XML snippet). The example below assumes you are moving files to the `E:\` in an `Archive\Statistics\` folder:
+*Important!* You should setup a new folder with needed rights on the target drive  _before_ you make changes to the configuration file (see notes below XML snippet). The example below assumes you are moving files to the `E:\` drive in an `Archive\Statistics\` folder:
 ```xml
     <statMetadataFile>
       <add name="FileName" value="e:\Archive\Statistics\stat_dbase.dat" description="Name of the statistics meta-data file including its path."
