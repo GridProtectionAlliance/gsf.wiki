@@ -5,7 +5,7 @@
 * Support for [PostgreSQL](https://www.postgresql.org/) configuration databases
 * Bulk power calculation adapter improvements including a more functional [AdjustmentStrategy](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Libraries/Adapters/PowerCalculations/PowerMultiCalculator/PowerMultiCalculatorAdapter.cs#L47) parameter for line-to-line and line-to-neutral adjusments
 * Time-series applications now allow for [self-hosted web applications](https://github.com/GridProtectionAlliance/openHistorian#openhistorian) which enables functionality for web based UIs and APIs
-* New dyanmic e-mail responder adapter that will send an e-mail based on a custom expression
+* New dyanmic e-mail responder adapter that will send an e-mail based on a [custom expression](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Libraries/Adapters/DynamicCalculator/EmailNotifier.cs#L96)
 * Simplified installation deployments signed with extended validation certificate
 
 ### Important Fixes:
