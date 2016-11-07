@@ -1,5 +1,5 @@
-[Critical Fixes](#critical-fixes)
-[Power Calculations Updates](#power-calculations-updates)
+[Critical Fixes](#critical-fixes)  
+[Power Calculations Updates](#power-calculations-updates)  
 [GSF Time-Series Library Updates](#gsf-time-series-library-updates)  
 [GSF Core Updates](#gsf-core-updates)  
 [GSF PQDIF / EMAX / SEL File Parser Updates](#gsf-pqdif--emax--sel-file-parser-updates)  
