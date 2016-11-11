@@ -13,12 +13,12 @@
 * PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results - includes both rectangular and polar based outputs.
 * LogFileViewer: Added new logging capabilities along with a Log File Viewer application to analyze logs
 * GSF.TimeSeries: Created a lookup cache for the main adapter meta-data using dictionary based lookups. This improved load times for input adapters on large systems (e.g., from 160 seconds to less than 1 second in some cases).
+* GSF.TimeSeries: Added a configuration setting that allows the use of a new RouteMappingHighLatencyLowCpu routing method. This routing method can be considered when a system has high CPU utilization and does not have many cascading dependencies. This method adds mandatory wait times in the routing table so that multiple frames will be routed together as a group instead of one frame at a time.
 
 #### GSF Time-Series Library Updates
 * GSF.TimeSeries: Fixed a race condition that could cause the system to become unresponsive when a GEP client disconnects.
 * GSF.TimeSeries: Added MeasurementReportingInterval to data publisher primary configuration settings to control reporting interval of connected client subscribers.
 * GSF.TimeSeries: Fixed a bug in the HighLatencyLowCpu routing table.
-* GSF.TimeSeries: Added a SystemSetting that allows the use of the new RouteMappingHighLatencyLowCpu routing method. You can consider this routing method if you have high CPU utilization and do not have many cascading dependencies. This method adds mandatory wait times in the routing table so multiple frames can be routed together instead of one frame at a time.
 * GSF.TimeSeries: Added overloads to ServiceHostBase.DisplayStatusMessage so that messages being relayed to ServiceHelper can be bypassed when needed.
 * GSF.TimeSeries: Added measurement reporting interval setting for GEP data publisher to allow control volume of data processed messaging updates.
 * GSF.TimeSeries: Added user commands and responses to GEP to allow for additional extensibility.
