@@ -7,6 +7,7 @@
 
 #### Critical Fixes
 * PhasorProtocolAdapters: Fixed issue in IEEE C37.118 concentrator output streams where phasors were being reordered if a cell had 10 or more phasors.
+* PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested - this corrects issues with SEL RTAC devices connecting to openPDC.
 
 #### Power Calculations Updates
 * PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results.
@@ -21,6 +22,8 @@
 * GSF.TimeSeries: Fixed a bug in the HighLatencyLowCpu routing table.
 * GSF.TimeSeries: Added a SystemSetting that allows the use of the new RouteMappingHighLatencyLowCpu routing method. You can consider this routing method if you have high CPU utilization and do not have many cascading dependencies. This method adds mandatory wait times in the routing table so multiple frames can be routed together instead of one frame at a time.
 * GSF.TimeSeries: Added overloads to ServiceHostBase.DisplayStatusMessage so that messages being relayed to ServiceHelper can be bypassed when needed.
+* GSF.TimeSeries: Added measurement reporting interval setting for GEP data publisher to allow control volume of data processed messaging updates.
+* GSF.TimeSeries: Added user commands and responses to GEP to allow for additional extensibility.
 
 #### GSF Core Updates
 * GSF.Core: Added a per processing thread cancellation token that can be checked in user defined processing function, e.g., m_processQueue.CancellationToken.Iscancelled, so that when a timeout occurs, function can exit gracefully.
@@ -39,6 +42,9 @@
 #### Other GSF Project Updates
 * GSF.COMTRADE: Updated parser to accept SEL comtrade files from other instrumentation sources.
 * GSF.ServiceProcess: Added overloads to ServiceHelper.UpdateStatus so that logger messages can be bypassed when needed, e.g., to remove duplicate log messages.
+* GSF.Historian: Updated 1.0 historian archive writes to not report time-tag exceptions for historical writes that are out of range.
+* GSF.PhasorProtocols: Fixed an error during IEEE C37.118 binary frame generation for Second of Century for frame of data received with an invalid timestamp.
+* GSF.PhasorProtocols: Updated check for configuration changes to safely ignore any issues with configuration frame generation when comparing received versus cached binary images.
 * GSF.TimeSeries.Transport.UI.WPF: [UserControls] Added code to check if frequencyRangeMin > frequencyRangeMax.
 * GSF.PhasorProtocols.UI.WPF: [UserControls] Add code to check if frequencyRangeMin > frequencyRangeMax.
 * GSF.PhasorProtocols.UI.WPF: Added Code to Validate settings before writing to IsolatedStorage.
