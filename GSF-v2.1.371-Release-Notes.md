@@ -12,7 +12,7 @@
 #### New Features / Optimizations
 * PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results - includes both rectangular and polar based outputs.
 * LogFileViewer: Added new logging capabilities along with a Log File Viewer application to analyze logs
-* GSF.TimeSeries: Created a lookup cache for the main DataSet so dictionary based lookups can occur for metadata. Improved Load Times for input adapters for large systems (from 160 seconds to less than 1 second in some cases).
+* GSF.TimeSeries: Created a lookup cache for the main adapter meta-data using dictionary based lookups. This improved load times for input adapters on large systems (e.g., from 160 seconds to less than 1 second in some cases).
 
 #### GSF Time-Series Library Updates
 * GSF.TimeSeries: Fixed a race condition that could cause the system to become unresponsive when a GEP client disconnects.
