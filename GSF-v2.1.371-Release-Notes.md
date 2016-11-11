@@ -1,5 +1,5 @@
 [Critical Fixes](#critical-fixes)  
-[Power Calculations Updates](#power-calculations-updates)  
+[New Features](#new-features)
 [GSF Time-Series Library Updates](#gsf-time-series-library-updates)  
 [GSF Core Updates](#gsf-core-updates)  
 [GSF PQDIF / EMAX / SEL File Parser Updates](#gsf-pqdif--emax--sel-file-parser-updates)  
@@ -9,11 +9,9 @@
 * PhasorProtocolAdapters: Fixed issue in IEEE C37.118 concentrator output streams where phasors were being reordered if a cell had 10 or more phasors.
 * PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested - this corrects issues with SEL RTAC devices connecting to openPDC.
 
-#### Power Calculations Updates
-* PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results.
-* PowerCalculations: Fixed impedance calculations and added polar based outputs.
-* PowerCalculations: Improved angle difference calculations.
-* PowerCalculations: Updated impedance calculator validations.
+#### New Features
+* PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results - includes both rectangular and polar based outputs.
+* LogFileViewer: Added new logging capabilities along with a Log File Viewer application to analyze logs
 
 #### GSF Time-Series Library Updates
 * GSF.TimeSeries: Fixed a race condition that could cause the system to become unresponsive when a GEP client disconnects.
