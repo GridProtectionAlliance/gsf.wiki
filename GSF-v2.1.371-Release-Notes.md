@@ -24,6 +24,7 @@
 * GSF.TimeSeries: Added user commands and responses to GEP to allow for additional extensibility.
 
 #### GSF Core Updates
+* GSF.Core: Added a dictionary cache to assembly type lookup functions (see AssemblyInfo.FindType) to speed searches for loaded types.
 * GSF.Core: Added a per processing thread cancellation token that can be checked in user defined processing function, e.g., m_processQueue.CancellationToken.Iscancelled, so that when a timeout occurs, function can exit gracefully.
 * GSF.Core: Added ShutdownHandler so ScheduledTask objects can be signaled and disposed of when the application shuts down. Also modified the WeakAction class to be more intuitive.
 * GSF.Core: Added a way to implement various optimizations through the SystemSettings config file.
