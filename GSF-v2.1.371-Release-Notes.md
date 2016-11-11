@@ -1,5 +1,5 @@
 [Critical Fixes](#critical-fixes)  
-[New Features](#new-features)  
+[New Features / Optimizations](#new-features--optimizations)  
 [GSF Time-Series Library Updates](#gsf-time-series-library-updates)  
 [GSF Core Updates](#gsf-core-updates)  
 [GSF PQDIF / EMAX / SEL File Parser Updates](#gsf-pqdif--emax--sel-file-parser-updates)  
@@ -9,14 +9,14 @@
 * PhasorProtocolAdapters: Fixed issue in IEEE C37.118 concentrator output streams where phasors were being reordered if a cell had 10 or more phasors.
 * PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested - this corrects issues with SEL RTAC devices connecting to openPDC.
 
-#### New Features
+#### New Features / Optimizations
 * PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results - includes both rectangular and polar based outputs.
 * LogFileViewer: Added new logging capabilities along with a Log File Viewer application to analyze logs
+* GSF.TimeSeries: Created a lookup cache for the main DataSet so dictionary based lookups can occur for metadata. Improved Load Times for input adapters for large systems (from 160 seconds to less than 1 second in some cases).
 
 #### GSF Time-Series Library Updates
 * GSF.TimeSeries: Fixed a race condition that could cause the system to become unresponsive when a GEP client disconnects.
 * GSF.TimeSeries: Added MeasurementReportingInterval to data publisher primary configuration settings to control reporting interval of connected client subscribers.
-* GSF.TimeSeries: Created a lookup cache for the main DataSet so dictionary based lookups can occur for metadata. Improved Load Times for input adapters and OGE from 160 seconds to less than 1 second.
 * GSF.TimeSeries: Fixed a bug in the HighLatencyLowCpu routing table.
 * GSF.TimeSeries: Added a SystemSetting that allows the use of the new RouteMappingHighLatencyLowCpu routing method. You can consider this routing method if you have high CPU utilization and do not have many cascading dependencies. This method adds mandatory wait times in the routing table so multiple frames can be routed together instead of one frame at a time.
 * GSF.TimeSeries: Added overloads to ServiceHostBase.DisplayStatusMessage so that messages being relayed to ServiceHelper can be bypassed when needed.
