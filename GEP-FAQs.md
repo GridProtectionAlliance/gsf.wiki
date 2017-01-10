@@ -15,7 +15,7 @@ SELECT VersionNumber FROM SchemaVersion;
 Note that your consuming subscriber code should gracefully handle cases where this field does not exist in the XML data set since by default this field is not included in a standard install of the openPDC.
 
 ### How to Filter GEP Meta-data Provided by a Publisher from a Subscriber
-Meta data filters can be applied to the Subscriber device connection string using see [filter syntax](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Documentation/FilterExpressions.md) against any table available in the source meta-data. By default the publisher responds with the following meta-data – this can be overridden by the [publisher](#how-to-adjust-available-gep-meta-data-provided-by-the-publisher), but this is normally only ever modified to include _more_ metadata fields, not less:
+Meta data filters can be applied to the Subscriber device connection string using see [filter syntax](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Documentation/FilterExpressions.md) against any table available in the source meta-data. By default the publisher responds with the following meta-data – this can be overridden by the [publisher](#how-to-augment-available-gep-meta-data-fields-provided-by-the-publisher), but this is normally only ever modified to include _more_ metadata fields, not less:
  
 ```SQL
 SELECT NodeID, UniqueID, OriginalSource, IsConcentrator, Acronym, Name, AccessID, ParentAcronym, ProtocolName, FramesPerSecond, CompanyAcronym, VendorAcronym, VendorDeviceName, Longitude, Latitude, InterconnectionName, ContactList, Enabled, UpdatedOn FROM DeviceDetail WHERE IsConcentrator = 0;
