@@ -1,4 +1,4 @@
-* [How to Augment Available Gateway Exchange Protocol Meta-data Fields Provided by the Publisher](#how-to-augment-available-gep-meta-data-provided-by-the-publisher)
+* [How to Augment Available Gateway Exchange Protocol Meta-data Fields Provided by the Publisher](#how-to-augment-available-gep-meta-data-fields-provided-by-the-publisher)
 * [How to Filter Gateway Exchange Protocol Meta-data Provided by a Publisher from a Subscriber](#how-to-filter-gep-meta-data-provided-by-a-publisher-from-a-subscriber)
 
 ### How to Augment Available GEP Meta-data Fields Provided by the Publisher
