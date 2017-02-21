@@ -6,9 +6,9 @@
 [Other GSF Project Updates](#other-gsf-project-updates)  
 
 #### Critical Fixes
-* PhasorProtocolAdapters: Fixed issue in IEEE C37.118 concentrator output streams where phasors were being reordered if a cell had 10 or more phasors.
-* PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested - this corrects issues with SEL RTAC devices connecting to openPDC.
-* DataSubscriber: Updated measurements received with GEP to apply any defined linear adjustments.
+* PhasorProtocolAdapters: Fixed issue in custom IEEE C37.118 concentrator output streams where phasors were being reordered if a cell had 10 or more phasors.
+* PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested instead of defaulting to config frame 2 - this corrects issues with SEL RTAC devices connecting to openPDC.
+* DataSubscriber: Updated measurements received with GEP to apply any linear adjustments defined in the local configuration.
 * GSF.Core: Added code to ensure that log files won't become deadlocked if an error occurs during rollover.
 
 #### New Features / Optimizations
