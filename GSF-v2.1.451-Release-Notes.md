@@ -10,6 +10,7 @@
 * PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested instead of defaulting to config frame 2 - this corrects issues with SEL RTAC devices connecting to openPDC.
 * DataSubscriber: Updated measurements received with GEP to apply any linear adjustments defined in the local configuration.
 * GSF.Core: Added code to ensure that log files won't become deadlocked if an error occurs during rollover.
+* GSF.TimeSeries: Updated DataSubscriber meta-data synchronization to exclude calculation and alarm signals from the device measurement removal processing such that if a local subscription creates new calculations associated with a subscribed device, the locally created measurements will not get automatically removed at the next synchronization.
 
 #### New Features / Optimizations
 * GrafanaAdapters: Added full set of aggregation and operational functions that operate on a per-series or per-set for all data sources that implement Grafana interfaces.
