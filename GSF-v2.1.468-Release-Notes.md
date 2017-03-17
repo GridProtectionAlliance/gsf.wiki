@@ -8,12 +8,13 @@
 #### Critical Fixes
 * PhasorProtocolAdapters: Fixed issue in custom IEEE C37.118 concentrator output streams where phasors were being reordered if a cell had 10 or more phasors.
 * PhasorProtocolAdapters: Updated IEEE C37.118 concentrator to allow an explicit config frame 1 to be returned when requested instead of defaulting to config frame 2 - this corrects issues with SEL RTAC devices connecting to openPDC.
+* PhasorProtocolAdapters: Corrected issue for output stream mappings when using PMU source device acronyms that are longer than 16 characters.
 * DataSubscriber: Updated measurements received with GEP to apply any linear adjustments defined in the local configuration.
 * GSF.Core: Added code to ensure that log files won't become deadlocked if an error occurs during rollover.
 * GSF.TimeSeries: Updated DataSubscriber meta-data synchronization to exclude calculation and alarm signals from the device measurement removal processing such that if a local subscription creates new calculations associated with a subscribed device, the locally created measurements will not get automatically removed at the next synchronization.
 
 #### New Features / Optimizations
-* GrafanaAdapters: Added full set of aggregation and operational functions that operate on a per-series or per-set for all data sources that implement Grafana interfaces.
+* GrafanaAdapters: Added full set of aggregation and operational functions that operate on a per-series or per-set for all data sources that implement Grafana interfaces. See [documentation](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Documentation/GrafanaFunctions.md).
 * PowerCalculations: Added calculators for wrapping angle difference and line impedance with resistance, reactance, conductance and susceptance results - includes both rectangular and polar based outputs.
 * LogFileViewer: Added new enhanced general logging capabilities along with a new application, Log File Viewer, that is used to analyze logs.
 * GSF.TimeSeries: Added an enhanced version of the time-series special compression algorithm.
@@ -25,6 +26,7 @@
 * GSF.TimeSeries: Added up-time statistics for system, subscriber, publisher, input streams and output streams
 * PowerCalculations: Updated average frequency calculator to (1) exclude NaN values from average results, (2) allow definable unreasonable thresholds, (3) improve flat-line value detection to throw out repeating values, and (4) added flag to AverageFrequency calculator to allow unreasonable results, e.g., zero, to be reported as NaN.
 * GSF.TimeSeries: Updated ServiceClientBase to make it easier to pipe commands from the command prompt.
+* GSF.PhasorProtocols.UI: Updated OutputStream data model to accommodate auto-assignment of "auto public config frame flag" based on current channel definitions
 
 #### GSF Time-Series Library Updates
 * GSF.TimeSeries: Fixed a race condition that could cause the system to become unresponsive when a GEP client disconnects.
@@ -49,6 +51,7 @@
 * GSF.TimeSeries: Fixed edge case in metadata synchronization when the subscriber gets the rug ripped out from under him - such as deleting the subscriber in the middle of metadata synchronization.
 
 #### GSF Core Updates
+* GSF.Core: Added ability to model expression amendments for SQL statements in modeled tables used with TableOperations using an [AmendExpressionAttribute] - this includes the ability to use run-time token replacements for modeled amendments, e.g., "`TOP {count}`" where count was configurable at run-time.
 * GSF.Core: Added a dictionary cache to assembly type lookup functions (see AssemblyInfo.FindType) to speed searches for loaded types.
 * GSF.Core: Added a per processing thread cancellation token that can be checked in user defined processing function, e.g., m_processQueue.CancellationToken.Iscancelled, so that when a timeout occurs, function can exit gracefully.
 * GSF.Core: Added ShutdownHandler so ScheduledTask objects can be signaled and disposed of when the application shuts down. Also modified the WeakAction class to be more intuitive.
@@ -62,6 +65,7 @@
 * GSF.Core: Updated CRON schedule parser to support range with interval syntax, i.e., start-stop/interval
 * GSF.Core: Fixed implementations using RegisterWaitForSingleObject in Mono.
 * GSF.Core: NullableWeakReference.cs - Replaced improper use of setting a WeakReference.Target to null.
+* GSF.Core: Fixed an issue with ArrayExtensions.IndexOf when finding sub-expressions towards the end of a string.
 
 #### GSF PQDIF / EMAX / SEL File Parser Updates
 * GSF.SELEventParser: Added ability to parse .cev files.
