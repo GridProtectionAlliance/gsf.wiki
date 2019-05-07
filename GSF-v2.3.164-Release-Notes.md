@@ -187,7 +187,7 @@
 * Added flag to relax validation when processing schema files in GSF.COMTRADE.
 * Added code to the directory listing in order to parse null terminated strings in GSF.Net for FTP
 * Updated EmbedFile, the embedded C++ resource file builder, to allow for optional null terminating character.
-* Updated SQLite binaries to version 1.0.109 - corrected serveral CVEs, including:
+* Updated SQLite binaries to version 1.0.109 - corrected serveral CVEs, including:CVE-2015-3717, CVE-2018-8740, CVE-2015-3414, CVE-2015-3415, CVE-2015-3416, CVE-2015-3417, CVE-2015-5895, CVE-2017-10989, CVE-2015-6607, CVE-2016-6153, CVE-2018-8740
 * Moved build location for unit tests out of the Libraries folder.
 * Updated NuGet badges to use buildstats.info
 * In GSF.ServiceProcess ServiceHelper, modified call to security provider factory to provide passthrough principal and turn off auto refresh.
