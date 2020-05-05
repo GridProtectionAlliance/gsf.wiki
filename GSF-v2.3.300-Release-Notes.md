@@ -258,4 +258,53 @@
 * Updated NuGet reference to Report.NET
 
 
+Added Grafana Alarm Panel Functionality to Grafana Statistic Data Sources
+Added XML Comment in ConfigFrame1
+Added  Config 3 frame header
+Added "RenameAllPointTags" invokable method to CommonPhasorServices in PhasorProtocolAdapters.
+Added Base KV field to Phasor UI
+Added Check fro CSVExclude Attribute when exporting CSV
+Added Command To request CFG3 frame
+Added Command To request CFG3 frame
+Added CSVExcludeField Attribute to mark data model fields that should not be included in CSV files
+Added data forwarding options to phasor measurement mapper.
+Added diff-match-path source code to GSF.Core in the GSF.Text namespace.
+Added Function to check if close Timestamp exists in Distribution
+Added Function to get status of individual Alarm
+Added GetAlarms to Grafana Controller
+Added Grafana Endpoint to get all available Device Alarm States and initial code for Device Groups
+Added Grafana Endpoint to Get Device Groups
+Added Location request to Grafana OH v1.0 API
+Added Option to Load dll from Path in InstallerActions.DatabaseQueryAction
+Added Option to round to distribution TS for sampling with less tahn 1/sec
+Added Optional Base Line to Rounding TS to avoid issues when using less than 1 sample/sec
+Added Owner and Lcoation tag per 2019 standard
+Added Special case for processing Difference Function from Grafana to avoid issues when applying SLICE
+Added tags and Guid for DisturbanceCategory
+Bump angular from 1.6.8 to 1.7.9 in /Source
+Case sensitive filename issue on Linux.
+Changed AlarmAdapter to include static functions to get Raised Alarms
+Fix outdated MONO code in TcpClient.cs and TlsClient.cs.
+Fixed errors in CSV adapters and Metadata adapters which caused base-class connection string parameters to be overwritten by their defaults.
+Fixed Exception in LocationData due to paralell loop accessing dataTable
+Fixed Formating of CSVExcludeFieldAttribute
+Fixed Issue in Grafana Alarm query when PointTag is not trimmed
+Fixed issue with Action Adapter not showing up in OpenPDC
+Fixed issues in AlarmAdapter
+Fixed Reference to CSVExcludeFieldAttribute
+Fixed Slicefxn functionality in Grafana Controller
+Fixxed XML Comments in DeviceAlarmStateAdapter
+GSF.Web; Updated GraphMeasurements to display point tag
+In MONO the stack is sometimes missing data, prevent logging exceptions.
+Merge branch 'Config3'
+Merge branch 'master' into CLDev
+Merge branch 'PQDiffupdate'
+Merge pull request #53 from zobo/mono-fix
+Moved Alarm Panel Tables to GSF Schema
+Moved default Alarmstates to GSF
+Moved DeviceAlarmStateAdapter and associated models from OpenPDC into GSF
+NuGet on Mono/Linux cannot handle backslashes. Changing to forward slash, please validate on windows.
+Removed special label for Grafana SetMode() function since mode can appear in multiple series
+Updated DeviceAlarm View to include Device ID
+updated Location Request and query Request to include information for Alarms
 
