@@ -1,3 +1,7 @@
+### Grid Solutions Framework (GSF) Release v2.3.302
+
+##### Find GSF on [NuGet](https://www.nuget.org/packages?q=GSF)
+
 ##### Updates to `GSF.Core`
 * Added additional overload to Common functions IsNumericType that takes explicit Type parameter.
 * Added configuration flag to WindowsUserInfo to allow for legacy group lookups to speed use authentication when using local accounts.
