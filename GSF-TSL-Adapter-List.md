@@ -1,5 +1,18 @@
 [<img src ="https://gridprotectionalliance.org/images/gpa-smalllock.png" align="right">](https://gridprotectionalliance.org)
-### GSF Time-Series Library (TSL) Adapter List
+## Grid Solutions Framework (GSF) Time-Series Library (TSL) Adapter List
+
+* [Adapter Overview](#adapter-overview)
+* [Computational Adapters](#computational-adapters)
+* [Dynamic Calculator Adapters](#dynamic-calculator-adapters)
+* [Phasor Protocol Adapters](#phasor-protocol-adapters)
+* [Testing Adapters](#testing-adapters)
+* [Database / Historian Adapters](#database--historian-adapters)
+* [Data Quality Monitoring Adapters](#data-quality-monitoring-adapters)
+* [File Operation Adapters](#file-operation-adapters)
+* [Publish / Subscribe Adapters](#publish--subscribe-adapters)
+* [Additional Adapters](#additional-adapters)
+
+* * *
 
 Adapter Overview
 ----------------
@@ -50,22 +63,7 @@ An example of this kind of adapter is the [Bulk Sequence Calculator](https://git
 *   [Creating a Custom Adapter](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Custom_Adapters.md)
 *   [Custom Adapter Creation Examples](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Two_Custom_Adapter_Examples.md)
 
-
 * * *
-
-
-Adapter Categories
-------------------
-
-*   [Computational Adapters](#computational-adapters)
-*   [Dynamic Calculator Adapters](#dynamic-calculator-adapters)
-*   [Phasor Protocol Adapters](#phasor-protocol-adapters)
-*   [Testing Adapters](#testing-adapters)
-*   [Database / Historian Adapters](#database--historian-adapters)
-*   [Data Quality Monitoring Adapters](#data-quality-monitoring-adapters)
-*   [File Operation Adapters](#file-operation-adapters)
-*   [Publish / Subscribe Adapters](#publish--subscribe-adapters)
-*   [Additional Adapters](#additional-adapters)
 
 Computational Adapters
 ----------------------
@@ -88,6 +86,8 @@ Some recently added adapters, e.g., the Bulk Sequence Calculator, will auto-conf
 *   [**Sequence Values**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/PowerCalculations) - (action) calculates a single set of sequence values (+/-/0) from configured time-series inputs
 *   [**Sequence Values (bulk)**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/PowerCalculations) - (action-collection) uses to calculate bulk sequence values (+/-/0) based on system configuration
 
+* * *
+
 Dynamic Calculator Adapters
 ---------------------------
 
@@ -100,6 +100,8 @@ See the following documentation on FLEE expressions: [Flee wiki examples](https:
 *   [**Email Notification**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/DynamicCalculator) - (action) sends an e-mail when time-series values trigger a Boolean expression as `True`
 *   [**Dynamic Calculator**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/DynamicCalculator) - (action) produces a new time-series value based on a user equation (expression) from time-series inputs
 *   [**Database Notification**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/DynamicCalculator) - (action) executes a database operation when time-series values trigger a Boolean expression as `True`
+
+* * *
 
 Phasor Protocol Adapters
 ------------------------
@@ -114,6 +116,9 @@ The following phasor protocol adapters form the foundation of allowing a time-se
 *   [**IEC 61850 Output Stream**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/PhasorProtocolAdapters/Iec61850_90_5) - (action) takes time-series values and create an IEC 61850-90-5 based output stream
 *   [**Phasor Measurement Mapper**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/PhasorProtocolAdapters) - (action) maps phasor protocol values to time-series measurements from any source phasor device
 
+* * *
+
+
 Testing Adapters
 ----------------
 
@@ -127,6 +132,9 @@ The testing adapters are available to developers and users experimenting with ti
 *   [**Virtual Action Adapter**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/TestingAdapters) - (action) creates a virtual action adapter for testing purposes
 *   [**Virtual Input Adapter**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/TestingAdapters) - (input) creates a virtual input adapter for testing purposes
 *   [**Virtual Output Adapter**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/TestingAdapters) - (output) creates a virtual output adapter for testing purposes
+
+* * *
+
 
 Database / Historian Adapters
 -----------------------------
@@ -150,6 +158,9 @@ These adapters provide production quality connectivity options to commericial hi
 *   [**OH 1.0 Output Adapter (Remote)**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/HistorianAdapters) - (output) used to export time-series data to a remote (socket) instance of the openHistorian v1.0
 *   [**Archivist Output Adapter**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/ArchivistAdapters) - (output) used to export time-series data to the Archivist historian
 
+* * *
+
+
 Data Quality Monitoring Adapters
 --------------------------------
 
@@ -162,6 +173,9 @@ Products like the [openPDC](https://www.gridprotectionalliance.org/productsPhaso
 *   [**Range Test**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/DataQualityMonitoring) - (action) used test time-series values to determine if values satisfy a range condition
 *   [**State Flags Transfer Adapter**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/DataQualityMonitoring) - (filter) used to transfers flags to / from time-series values
 *   [**Device Statistic Adapters**](https://github.com/gridprotectionalliance/    ) - (facile-action) used to monitor and report device alarm states based on time-series input values
+
+* * *
+
 
 File Operation Adapters
 -----------------------
@@ -183,6 +197,9 @@ Time-series operations as it relates to files include options for reading and wr
 *   [**Metadata Export**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/MetadataAdapters) - (facile-action) exports system metadata to a file for transport as time-series data chunks (e.g., over STTP)
 *   [**Metadata Import**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/Adapters/MetadataAdapters) - (facile-action) imports system metadata from a file-based transport as time-series data chunks (e.g., over STTP)
 
+* * *
+
+
 Publish / Subscribe Adapters
 ----------------------------
 
@@ -194,6 +211,8 @@ Ideal use cases for protocols like STTP include those that need to securely exch
 *   [**STTP (IEEE 2664) Subscriber**](https://github.com/sttp/gsfapi) - (input) used to subscribe to time-series data using the Streaming Telemetry Transport Protocol
 *   [**GEP Publisher**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/GSF.TimeSeries/Transport) - (action-collection) used to publish time-series data using the Gateway Exchange Protocol
 *   [**GEP Subscriber**](https://github.com/gridprotectionalliance/gsf/tree/master/Source/Libraries/GSF.TimeSeries/Transport) - (input) used to subscribe to time-series data using the Gateway Exchange Protocol
+
+* * *
 
 Additional Adapters
 -------------------
