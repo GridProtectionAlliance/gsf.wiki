@@ -1,6 +1,5 @@
-# GSF Time-Series Library (TSL) Adapter List
 [<img src ="https://gridprotectionalliance.org/images/gpa-smalllock.png" align="right">](https://gridprotectionalliance.org)
-<br/>
+### GSF Time-Series Library (TSL) Adapter List
 
 Adapter Overview
 ----------------
