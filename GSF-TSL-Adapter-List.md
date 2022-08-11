@@ -18,9 +18,9 @@
 Adapter Overview
 ----------------
 
-The [time-series data processing library](/technology.asp#TSL) (TSL) in the [Grid Solutions Framework](/technology.asp#GSF) is a core collection of classes used to manage, process and respond to dynamic changes in fast moving streaming time-series data in real-time. TSL components allow applications to be architected as measurement routing systems. Any application can host the library which will allow the application to become a "measurement router" that can host any of the TSL's pluggable adapters. More information about the time-series adapters that are available as part of the Grid Solutions Framework can be found in the [online adapter documentation](https://www.gridprotectionalliance.org/NightlyBuilds/GridSolutionsFramework/Help/Adapters/).
+The [time-series data processing library](https://gridprotectionalliance.org/docs/products/gsf/tsl-components-2015.pdf) (TSL) in the [Grid Solutions Framework](https://github.com/GridProtectionAlliance/gsf/) is a core collection of classes used to manage, process and respond to dynamic changes in fast moving streaming time-series data in real-time. TSL components allow applications to be architected as measurement routing systems. Any application can host the library which will allow the application to become a "measurement router" that can host any of the TSL's pluggable adapters. More information about the time-series adapters that are available as part of the Grid Solutions Framework can be found in the [online adapter documentation](https://www.gridprotectionalliance.org/NightlyBuilds/GridSolutionsFramework/Help/Adapters/).
 
-The [openPDC](/productsPhasor.asp#PDC), [SIEGate](/productsPhasor.asp#SIEGate), and [opehHistorian](/productsPhasor.asp#Historian) are examples of projects based on the [TSL](/technology.asp#TSL). To build a time-series application that can use any of these adapters, or other custom adapters built on the TSL, see the [Project Alpha](https://github.com/gridprotectionalliance/projectalpha) GitHub site and some simple steps on [building a time-series library project](https://sway.office.com/1k26ACsHhV97nLIG?ref=Link).
+The [openPDC](https://gridprotectionalliance.org/phasor-PDC.html), [SIEGate](https://gridprotectionalliance.org/phasor-SIEGate.html), and [openHistorian](https://gridprotectionalliance.org/phasor-Historian.html) are examples of projects based on the [TSL](https://gridprotectionalliance.org/adapter-overview.html). To build a time-series application that can use any of these adapters, or other custom adapters built on the TSL, see the [Project Alpha](https://github.com/gridprotectionalliance/projectalpha) GitHub site and some simple steps on [building a time-series library project](https://sway.office.com/1k26ACsHhV97nLIG?ref=Link).
 
 -----------------
 
@@ -56,13 +56,14 @@ An example of this kind of adapter is the [Bulk Sequence Calculator](https://git
 
 ## Helpful Adapter Links
 
-*   [Time-Series Library Overview](https://gridprotectionalliance.org/docs/products/gsf/tsl-components-2015.pdf)
-*   [Common Adapter Connection String Parameters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Connection_Strings.md)
-*   [Syntax for Input / Output Measurements](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Connection_Strings.md#syntax-for-inputmeasurementkeys-and-outputmeasurements)
-*   [Filter Expressions (per GSF docs)](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Documentation/FilterExpressions.md)
-*   [Filter Expressions (per STTP docs)](https://sttp.github.io/documentation/filter-expressions/#filter-expressions)
-*   [Creating a Custom Adapter](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Custom_Adapters.md)
-*   [Custom Adapter Creation Examples](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Two_Custom_Adapter_Examples.md)
+* [Time-Series Library Overview](https://gridprotectionalliance.org/docs/products/gsf/tsl-components-2015.pdf)
+* [Common Adapter Connection String Parameters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Connection_Strings.md)
+* [Syntax for Input / Output Measurements](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Connection_Strings.md#syntax-for-inputmeasurementkeys-and-outputmeasurements)
+* [Filter Expressions (per GSF docs)](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Documentation/FilterExpressions.md)
+* [Filter Expressions (per STTP docs)](https://sttp.github.io/documentation/filter-expressions/#filter-expressions)
+* [Creating a Custom Adapter](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Custom_Adapters.md)
+* [Custom Adapter Creation Examples](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Two_Custom_Adapter_Examples.md)
+* [TLS Adapter Coding Help Documentation](https://www.gridprotectionalliance.org/NightlyBuilds/GridSolutionsFramework/Help/)
 
 * * *
 
