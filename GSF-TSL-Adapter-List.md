@@ -2,6 +2,7 @@
 ## Grid Solutions Framework (GSF) Time-Series Library (TSL) Adapter List
 
 * [Adapter Overview](#adapter-overview)
+* [Helpful Adapter Links](#helpful-adapter-links)
 * [Computational Adapters](#computational-adapters)
 * [Dynamic Calculator Adapters](#dynamic-calculator-adapters)
 * [Phasor Protocol Adapters](#phasor-protocol-adapters)
@@ -53,7 +54,7 @@ Collection Adapters: In addition to individual _input_, _action_, and _output_ a
 
 An example of this kind of adapter is the [Bulk Sequence Calculator](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Libraries/Adapters/PowerCalculations/BulkSequenceCalculator.cs). This collection-based adapter creates multiple instances of the single [Sequence Calculator](https://github.com/GridProtectionAlliance/gsf/blob/master/Source/Libraries/Adapters/PowerCalculations/SequenceCalculator.cs) adapter, one for each available set of configured inputs.
 
-### Helpful Adapter Links
+## Helpful Adapter Links
 
 *   [Time-Series Library Overview](https://gridprotectionalliance.org/docs/products/gsf/tsl-components-2015.pdf)
 *   [Common Adapter Connection String Parameters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Connection_Strings.md)
